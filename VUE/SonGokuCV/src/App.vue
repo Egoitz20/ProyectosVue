@@ -6,7 +6,9 @@ import ComponentePadreCV from './view/cv.vue'
 
 <template>
   <main>
-    <ComponentePadreCV />
+    <div class="contenedor">
+      <ComponentePadreCV />
+    </div>
   </main>
 </template>
 
