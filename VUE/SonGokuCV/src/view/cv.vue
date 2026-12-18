@@ -136,48 +136,49 @@ const cvDatos = {
 <template>
   <!-- {{ cvDatos }} -->
   <!-- <DatosInfo :data="cvDatos.apartados[0]" /> -->
+  <div class="d-flex flex-row mb-2">
+    <!-- __________INICIO Parte izquierda del CV INICIO__________ -->
+    <div class="p-2 bg-primary-subtle">
+      <Imagen />
+      <DatosPersonales
+        title="DATOS PERSONALES"
+        :datosPersonales="cvDatos['Datos Personales']"
+        :ubicacion="cvDatos['Datos Personales'].Ubicaciones"
+      />
+      <Competencias title="COMPETENCIAS" :competencias="cvDatos.Competencias.atributos" />
+      <TecnicasClave
+        title="TÉCNICAS CLAVE"
+        :tecnicas="cvDatos.Habilidades.tecnicas"
+        :transformaciones="cvDatos.Habilidades.transformaciones"
+      />
+      <Idiomas title="IDIOMAS" :idiomas="cvDatos.Idiomas.idioma" />
+      <Eslogan :eslogan="cvDatos.Eslogan" :nombre="cvDatos.Nombre" />
+    </div>
+    <!-- __________FIN Parte izquierda del CV FIN__________ -->
 
-  <!-- __________INICIO Parte izquierda del CV INICIO__________ -->
-  <div class="parte-izquierda">
-    <Imagen />
-    <DatosPersonales
-      title="DATOS PERSONALES"
-      :datosPersonales="cvDatos['Datos Personales']"
-      :ubicacion="cvDatos['Datos Personales'].Ubicaciones"
-    />
-    <Competencias title="COMPETENCIAS" :competencias="cvDatos.Competencias.atributos" />
-    <TecnicasClave
-      title="TÉCNICAS CLAVE"
-      :tecnicas="cvDatos.Habilidades.tecnicas"
-      :transformaciones="cvDatos.Habilidades.transformaciones"
-    />
-    <Idiomas title="IDIOMAS" :idiomas="cvDatos.Idiomas.idioma" />
-    <Eslogan :eslogan="cvDatos.Eslogan" :nombre="cvDatos.Nombre" />
+    <!--************************************************************************ -->
+    <!--************************************************************************ -->
+    <!--************************************************************************ -->
+
+    <!-- __________INICIO Parte derecha del CV INICIO__________ -->
+    <div class="p-2">
+      <Presentacion
+        :title="cvDatos.Documento"
+        :nombre="cvDatos.Nombre"
+        :datos="cvDatos['Datos Titulo'].datos"
+        :disponibilidad="cvDatos.Disponibilidad"
+        :ubicaciones="cvDatos['Datos Personales'].Ubicaciones"
+      />
+
+      <Perfil
+        :titulo="cvDatos.Perfil[0].titulo"
+        :introduccion="cvDatos.Perfil[1].introduccion"
+        :descripcion="cvDatos.Perfil[2].descripcion"
+      />
+
+      <experienciaProfesional :experiencias="cvDatos.Experiencias" />
+    </div>
+
+    <!-- __________FIN Parte derecha del CV FIN__________ -->
   </div>
-  <!-- __________FIN Parte izquierda del CV FIN__________ -->
-
-  <!--************************************************************************ -->
-  <!--************************************************************************ -->
-  <!--************************************************************************ -->
-
-  <!-- __________INICIO Parte derecha del CV INICIO__________ -->
-  <div class="parte-derecha">
-    <Presentacion
-      :title="cvDatos.Documento"
-      :nombre="cvDatos.Nombre"
-      :datos="cvDatos['Datos Titulo'].datos"
-      :disponibilidad="cvDatos.Disponibilidad"
-      :ubicaciones="cvDatos['Datos Personales'].Ubicaciones"
-    />
-
-    <Perfil
-      :titulo="cvDatos.Perfil[0].titulo"
-      :introduccion="cvDatos.Perfil[1].introduccion"
-      :descripcion="cvDatos.Perfil[2].descripcion"
-    />
-
-    <experienciaProfesional :experiencias="cvDatos.Experiencias" />
-  </div>
-
-  <!-- __________FIN Parte derecha del CV FIN__________ -->
 </template>

@@ -6,7 +6,7 @@ defineProps({
 </script>
 
 <template>
-  <h2>{{ experiencia.titulo }}</h2>
+  <h3>{{ experiencia.titulo }}</h3>
   <p>{{ experiencia.puesto }}</p>
   <ul v-for="descripcion in experiencia.descripcion" :key="descripcion">
     <li>{{ descripcion.exp  }}</li>
