@@ -48,6 +48,8 @@ const listaTarea = [
 </script>
 
 <template>
+
+    <h1>Listado Tereas</h1>
  
     <table>
         <thead>
