@@ -1,11 +1,18 @@
+<script setup lang="ts">
+import AgregarTarea from './componentes/agregarTarea.vue';
+import Tareas from './componentes/listadoTareas.vue';
+
+</script>
+
 <script setup></script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <h1>Estas en TodoList!</h1>
+  <p>Buena eleccion</p>
+
+  <Tareas />
+  <br>
+  <AgregarTarea />
 </template>
 
 <style scoped></style>
