@@ -1,18 +1,14 @@
-<script setup lang="ts">
-import AgregarTarea from './componentes/agregarTarea.vue';
-import Tareas from './componentes/listadoTareas.vue';
-
-</script>
+<!-- src/App.vue -->
+<script setup lang="ts"></script>
 
 <script setup></script>
 
 <template>
-  <h1>Estas en TodoList!</h1>
-  <p>Buena eleccion</p>
+  <h1>TodoList!</h1>
 
-  <Tareas />
-  <br>
-  <AgregarTarea />
+  <main>
+    <RouterView />
+  </main>
 </template>
 
 <style scoped></style>
